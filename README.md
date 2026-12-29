@@ -1,6 +1,6 @@
 # Fluence Inference for Hermes Agent
 
-Adds [Fluence Inference](https://inference.fluence.cloud) to Hermes Agent as a model provider (provider id `fluence`). Fluence Inference is an OpenAI-compatible router. Maintained by Daniel, who works at Fluence.
+Adds [Fluence Inference](https://inference.fluence.cloud) to Hermes Agent as a model provider (provider id `fluence`). Fluence Inference is an OpenAI-compatible router. Maintained by Fluence.
 
 ## Install
 
@@ -8,7 +8,7 @@ Adds [Fluence Inference](https://inference.fluence.cloud) to Hermes Agent as a m
 2. Install the plugin:
 
    ```sh
-   hermes plugins install danielsdlv/hermes-provider-fluence --enable
+   hermes plugins install fluence --enable
    ```
 
 3. Run `hermes model`, choose **Fluence Inference**, enter the key when prompted for `FLUENCE_API_KEY`, and pick a model.
